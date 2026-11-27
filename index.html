@@ -7,7 +7,7 @@
   <meta name="description" content="Guides, printing tips and product previews for KSeeD printables and Adobe Stock images. Digital downloads sold on Gumroad; stock images licensed on Adobe Stock.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="canonical" href="https://kseed1060.github.io/">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -37,43 +37,37 @@
 
   <main>
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <span class="v-label">atelier</span>
-          <p class="kicker">An independent print atelier</p>
-          <h1>Printables and winter illustrations, <em>for the seasons ahead.</em></h1>
-          <p class="lede">KSeeD makes download-and-print packs for Lunar New Year and Seollal 2027, dated planners, winter window art, and Japanese-style seasonal illustrations on Adobe Stock. Browse the artwork, read how to print, then buy the files on Gumroad when you’re ready.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="#seasonal">Browse the collection</a>
-            <a class="btn btn-ghost btn-lg" href="guides/adobe-stock.html">Adobe Stock portfolio</a>
+      <div class="hero-bleed">
+        <img class="hero-bg" src="assets/illust-ice-rink.jpg" alt="A snowy town ice rink at winter dusk, with a snowman in a red scarf and string lights over the ice" width="1480" height="832">
+        <div class="hero-wash" aria-hidden="true"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="v-label">atelier</span>
+            <p class="kicker handwritten">an independent print atelier</p>
+            <h1>Printables and winter illustrations, <em>for the seasons ahead.</em></h1>
+            <p class="lede">KSeeD makes download-and-print packs for Lunar New Year and Seollal 2027, dated planners, winter window art, and Japanese-style seasonal illustrations on Adobe Stock. Browse the artwork, read how to print, then buy the files on Gumroad when you’re ready.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="#seasonal">Browse the collection</a>
+              <a class="btn btn-ghost btn-lg" href="guides/adobe-stock.html">Adobe Stock portfolio</a>
+            </div>
+          </div>
+          <div class="hero-polaroids" aria-label="Featured winter illustrations">
+            <figure class="polaroid p1">
+              <img src="assets/illust-cabin-stove.jpg" alt="A wood cabin interior with a glowing stove, copper kettle and a pink winter dusk outside the window" width="1400" height="788">
+              <figcaption>Warm by the stove</figcaption>
+            </figure>
+            <figure class="polaroid p2">
+              <img src="assets/illust-bakery.jpg" alt="Fresh loaves and baguettes by a frosted bakery window looking onto a snowy village" width="1200" height="675">
+              <figcaption>Little winter bakery</figcaption>
+            </figure>
+            <figure class="polaroid p3">
+              <img src="assets/illust-snowman.jpg" alt="A cheerful snowman in a red knitted scarf standing in a sunny snowy garden" width="1200" height="675">
+              <figcaption>Red-scarf snowman</figcaption>
+            </figure>
           </div>
         </div>
-        <figure class="hero-plate">
-          <div class="frame-double">
-            <img src="assets/illust-ice-rink.jpg" alt="A snowy town ice rink at winter dusk, with a snowman in a red scarf and string lights over the ice" width="1480" height="832">
-          </div>
-          <figcaption><strong>Ice rink at dusk</strong><span>Adobe Stock illustration</span></figcaption>
-        </figure>
       </div>
-      <div class="wrap hero-gallery" aria-label="Featured winter illustrations">
-        <a class="illust-plate" href="guides/adobe-stock.html">
-          <div class="frame-double"><img src="assets/illust-cabin-stove.jpg" alt="A wood cabin interior with a glowing stove, copper kettle and a pink winter dusk outside the window" width="1400" height="788" loading="lazy"></div>
-          <span>Warm by the stove</span>
-        </a>
-        <a class="illust-plate" href="guides/adobe-stock.html">
-          <div class="frame-double"><img src="assets/illust-bakery.jpg" alt="Fresh loaves and baguettes by a frosted bakery window looking onto a snowy village" width="1200" height="675" loading="lazy"></div>
-          <span>Little winter bakery</span>
-        </a>
-        <a class="illust-plate" href="guides/adobe-stock.html">
-          <div class="frame-double"><img src="assets/illust-snowy-choga.jpg" alt="A snow-covered thatched choga house beside a persimmon tree on a quiet winter morning" width="1200" height="675" loading="lazy"></div>
-          <span>Snowy choga morning</span>
-        </a>
-        <a class="illust-plate" href="guides/adobe-stock.html">
-          <div class="frame-double"><img src="assets/illust-snowman.jpg" alt="A cheerful snowman in a red knitted scarf standing in a sunny snowy garden" width="1200" height="675" loading="lazy"></div>
-          <span>Red-scarf snowman</span>
-        </a>
-      </div>
-      <div class="wrap ornament-wave" aria-hidden="true"></div>
+      <div class="ornament-row" aria-hidden="true"></div>
     </section>
 
     <section class="catalog" id="shop">
@@ -92,14 +86,14 @@
         <div class="block block-seasonal" id="seasonal">
           <div class="section-head">
             <div>
-              <p class="kicker">Season ahead</p>
+              <p class="kicker handwritten">season ahead</p>
               <h2>Lunar New Year &amp; Seollal 2027</h2>
               <p>The Year of the Goat (Fire Goat) begins on 6 February 2027. These packs share a red-and-gold language and work for Spring Festival, Korean Seollal and Vietnamese Tết.</p>
             </div>
           </div>
           <div class="grid">
         <article class="card">
-          <a class="card-media" href="guides/lunar-new-year-2027-pack.html"><img src="assets/lny-2027-pack.jpg" alt="Gift tags, wall art and Year of the Goat decor from the Lunar New Year 2027 printable pack" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="guides/lunar-new-year-2027-pack.html"><img src="assets/lny-2027-pack.jpg" alt="Gift tags, wall art and Year of the Goat decor from the Lunar New Year 2027 printable pack" width="800" height="1200" loading="lazy"><span class="sticker-guide">Guide</span><span class="badge-price">$6</span></a>
           <div class="card-body">
             <div class="tag">Year of the Goat pack</div>
             <h3><a href="guides/lunar-new-year-2027-pack.html">Lunar New Year 2027 Printable Pack</a></h3>
@@ -113,7 +107,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="guides/lunar-new-year-money-envelopes.html"><img src="assets/money-envelopes.jpg" alt="Three Year of the Goat lucky-money envelopes in red and gold" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="guides/lunar-new-year-money-envelopes.html"><img src="assets/money-envelopes.jpg" alt="Three Year of the Goat lucky-money envelopes in red and gold" width="800" height="1200" loading="lazy"><span class="sticker-guide">Guide</span><span class="badge-price">$5</span></a>
           <div class="card-body">
             <div class="tag">Sebaetdon / hongbao</div>
             <h3><a href="guides/lunar-new-year-money-envelopes.html">Lunar New Year 2027 Money Envelopes</a></h3>
@@ -127,7 +121,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="guides/year-of-the-goat-wall-art.html"><img src="assets/goat-wall-art.jpg" alt="Framed Year of the Goat wall art prints in red, ivory and gold" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="guides/year-of-the-goat-wall-art.html"><img src="assets/goat-wall-art.jpg" alt="Framed Year of the Goat wall art prints in red, ivory and gold" width="800" height="1200" loading="lazy"><span class="sticker-guide">Guide</span><span class="badge-price">$8</span></a>
           <div class="card-body">
             <div class="tag">8 printables</div>
             <h3><a href="guides/year-of-the-goat-wall-art.html">Year of the Goat 2027 Wall Art Set</a></h3>
@@ -141,7 +135,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/lny-2027-family-games?utm_source=pinterest&utm_medium=referral&utm_campaign=lny-2027-family-games" rel="noopener"><img src="assets/family-games.jpg" alt="Lunar New Year 2027 family game pack printables" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/lny-2027-family-games?utm_source=pinterest&utm_medium=referral&utm_campaign=lny-2027-family-games" rel="noopener"><img src="assets/family-games.jpg" alt="Lunar New Year 2027 family game pack printables" width="800" height="1200" loading="lazy"><span class="badge-price">$6</span></a>
           <div class="card-body">
             <div class="tag">Party games</div>
             <h3>Lunar New Year 2027 Family Game Pack</h3>
@@ -159,14 +153,14 @@
         <div class="block block-seasonal">
           <div class="section-head">
             <div>
-              <p class="kicker">Evergreen winter</p>
+              <p class="kicker handwritten">evergreen winter</p>
               <h2>Window art &amp; gatherings</h2>
               <p>Decor that is winter, not Christmas, so it can stay on the glass into February — plus a mahjong-night set for a table at home.</p>
             </div>
           </div>
           <div class="grid">
         <article class="card">
-          <a class="card-media" href="guides/winter-window-art.html"><img src="assets/winter-window.jpg" alt="Winter window art snowflake silhouettes and a cabin scene" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="guides/winter-window-art.html"><img src="assets/winter-window.jpg" alt="Winter window art snowflake silhouettes and a cabin scene" width="800" height="1200" loading="lazy"><span class="sticker-guide">Guide</span><span class="badge-price">$7</span></a>
           <div class="card-body">
             <div class="tag">Window decor</div>
             <h3><a href="guides/winter-window-art.html">Winter Window Art — Snowflake Silhouettes</a></h3>
@@ -180,7 +174,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/mahjong-night-printables?utm_source=pinterest&utm_medium=referral&utm_campaign=mahjong-night-printables" rel="noopener"><img src="assets/mahjong-night.jpg" alt="Mahjong night party printable invitation and table set" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/mahjong-night-printables?utm_source=pinterest&utm_medium=referral&utm_campaign=mahjong-night-printables" rel="noopener"><img src="assets/mahjong-night.jpg" alt="Mahjong night party printable invitation and table set" width="800" height="1200" loading="lazy"><span class="badge-price">$9</span></a>
           <div class="card-body">
             <div class="tag">Invitation & score sheets</div>
             <h3>Mahjong Night Party Printables</h3>
@@ -195,7 +189,7 @@
       </div>
   
 <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/nye-2027-party-games?utm_source=pinterest&utm_medium=referral&utm_campaign=nye-2027-party-games" rel="noopener"><img src="assets/nye-games.jpg" alt="New Year’s Eve 2027 printable party games" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/nye-2027-party-games?utm_source=pinterest&utm_medium=referral&utm_campaign=nye-2027-party-games" rel="noopener"><img src="assets/nye-games.jpg" alt="New Year’s Eve 2027 printable party games" width="800" height="1200" loading="lazy"><span class="badge-price">$6</span></a>
           <div class="card-body">
             <div class="tag">Bingo & countdown</div>
             <h3>New Year's Eve 2027 Party Games</h3>
@@ -218,7 +212,7 @@
           </div>
           <div class="grid">
         <article class="card">
-          <a class="card-media" href="guides/budget-planner-2027.html"><img src="assets/budget-planner.jpg" alt="2027 Budget Planner cover and monthly budget pages" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="guides/budget-planner-2027.html"><img src="assets/budget-planner.jpg" alt="2027 Budget Planner cover and monthly budget pages" width="800" height="1200" loading="lazy"><span class="sticker-guide">Guide</span><span class="badge-price">$7</span></a>
           <div class="card-body">
             <div class="tag">Monthly budget & trackers</div>
             <h3><a href="guides/budget-planner-2027.html">2027 Budget Planner</a></h3>
@@ -232,7 +226,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="guides/adhd-2027-calendar.html"><img src="assets/adhd-calendar.jpg" alt="ADHD-friendly 2027 calendar and monthly planner pages" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="guides/adhd-2027-calendar.html"><img src="assets/adhd-calendar.jpg" alt="ADHD-friendly 2027 calendar and monthly planner pages" width="800" height="1200" loading="lazy"><span class="sticker-guide">Guide</span><span class="badge-price">$7</span></a>
           <div class="card-body">
             <div class="tag">Calendar + monthly reset</div>
             <h3><a href="guides/adhd-2027-calendar.html">ADHD-Friendly 2027 Calendar & Planner</a></h3>
@@ -246,7 +240,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="guides/sinking-funds-2027.html"><img src="assets/sinking-funds.jpg" alt="2027 cash envelope sinking funds tracker pages" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="guides/sinking-funds-2027.html"><img src="assets/sinking-funds.jpg" alt="2027 cash envelope sinking funds tracker pages" width="800" height="1200" loading="lazy"><span class="sticker-guide">Guide</span><span class="badge-price">$7</span></a>
           <div class="card-body">
             <div class="tag">Savings envelopes</div>
             <h3><a href="guides/sinking-funds-2027.html">Cash Envelope Sinking Funds Tracker 2027</a></h3>
@@ -260,7 +254,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/vision-board-2027?utm_source=pinterest&utm_medium=referral&utm_campaign=vision-board-2027" rel="noopener"><img src="assets/vision-board.jpg" alt="2027 vision board template kit" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/vision-board-2027?utm_source=pinterest&utm_medium=referral&utm_campaign=vision-board-2027" rel="noopener"><img src="assets/vision-board.jpg" alt="2027 vision board template kit" width="800" height="1200" loading="lazy"><span class="badge-price">$6</span></a>
           <div class="card-body">
             <div class="tag">Printable + digital</div>
             <h3>2027 Vision Board Template Kit</h3>
@@ -276,7 +270,7 @@
         <div class="block block-stock" id="stock">
           <div class="section-head">
             <div>
-              <p class="kicker">Stock images</p>
+              <p class="kicker handwritten">stock art prints</p>
               <h2>Seasonal art on Adobe Stock</h2>
             </div>
           </div>
@@ -326,14 +320,14 @@
         <div class="block block-seasonal" id="christmas">
           <div class="section-head">
             <div>
-              <p class="kicker">Also in the shop</p>
+              <p class="kicker handwritten">also in the shop</p>
               <h2>Christmas printables</h2>
               <p>These are still available as digital downloads. They are a better fit for next season’s planning than for last-minute December traffic.</p>
             </div>
           </div>
           <div class="grid">
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/mlhnqs?utm_source=pinterest&utm_medium=referral&utm_campaign=christmas-games-pack" rel="noopener"><img src="assets/christmas-games.jpg" alt="Christmas family game night printable pack" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/mlhnqs?utm_source=pinterest&utm_medium=referral&utm_campaign=christmas-games-pack" rel="noopener"><img src="assets/christmas-games.jpg" alt="Christmas family game night printable pack" width="800" height="1200" loading="lazy"><span class="badge-price">$7</span></a>
           <div class="card-body">
             <div class="tag">12 games & bingo</div>
             <h3>Christmas Family Game Night</h3>
@@ -346,7 +340,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/dwxfja?utm_source=pinterest&utm_medium=referral&utm_campaign=christmas-gift-budget-planner" rel="noopener"><img src="assets/christmas-gift-planner.jpg" alt="Christmas gift planner and holiday budget tracker" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/dwxfja?utm_source=pinterest&utm_medium=referral&utm_campaign=christmas-gift-budget-planner" rel="noopener"><img src="assets/christmas-gift-planner.jpg" alt="Christmas gift planner and holiday budget tracker" width="800" height="1200" loading="lazy"><span class="badge-price">$6</span></a>
           <div class="card-body">
             <div class="tag">Gift planner</div>
             <h3>Christmas Gift Planner & Holiday Budget Tracker</h3>
@@ -359,7 +353,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/finxza?utm_source=pinterest&utm_medium=referral&utm_campaign=dog-christmas-planner" rel="noopener"><img src="assets/dog-christmas.jpg" alt="Christmas with your dog holiday planner" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/finxza?utm_source=pinterest&utm_medium=referral&utm_campaign=dog-christmas-planner" rel="noopener"><img src="assets/dog-christmas.jpg" alt="Christmas with your dog holiday planner" width="800" height="1200" loading="lazy"><span class="badge-price">$5</span></a>
           <div class="card-body">
             <div class="tag">For dog owners</div>
             <h3>Christmas With Your Dog — Holiday Planner</h3>
@@ -372,7 +366,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/ubuwvg?utm_source=pinterest&utm_medium=referral&utm_campaign=teacher-christmas-gift-tags" rel="noopener"><img src="assets/teacher-tags.jpg" alt="Christmas gift tags for students from a teacher" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/ubuwvg?utm_source=pinterest&utm_medium=referral&utm_campaign=teacher-christmas-gift-tags" rel="noopener"><img src="assets/teacher-tags.jpg" alt="Christmas gift tags for students from a teacher" width="800" height="1200" loading="lazy"><span class="badge-price">$3</span></a>
           <div class="card-body">
             <div class="tag">Gift tags</div>
             <h3>Christmas Gift Tags for Students from Teacher</h3>
@@ -385,7 +379,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/oarhsa?utm_source=pinterest&utm_medium=referral&utm_campaign=toddler-christmas-coloring" rel="noopener"><img src="assets/toddler-coloring.jpg" alt="Toddler Christmas coloring pages" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/oarhsa?utm_source=pinterest&utm_medium=referral&utm_campaign=toddler-christmas-coloring" rel="noopener"><img src="assets/toddler-coloring.jpg" alt="Toddler Christmas coloring pages" width="800" height="1200" loading="lazy"><span class="badge-price">$3</span></a>
           <div class="card-body">
             <div class="tag">Color & learn words</div>
             <h3>Toddler Christmas Coloring Pages</h3>
@@ -398,7 +392,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/wbohxz?utm_source=pinterest&utm_medium=referral&utm_campaign=christmas-eve-box-printables" rel="noopener"><img src="assets/eve-box.jpg" alt="Christmas Eve box printables for kids" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/wbohxz?utm_source=pinterest&utm_medium=referral&utm_campaign=christmas-eve-box-printables" rel="noopener"><img src="assets/eve-box.jpg" alt="Christmas Eve box printables for kids" width="800" height="1200" loading="lazy"><span class="badge-price">$5</span></a>
           <div class="card-body">
             <div class="tag">Labels & notes</div>
             <h3>Christmas Eve Box Printables for Kids</h3>
@@ -411,7 +405,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/rlvcqc?utm_source=pinterest&utm_medium=referral&utm_campaign=pink-christmas-wall-art" rel="noopener"><img src="assets/pink-christmas.jpg" alt="Pink Christmas printable wall art and gift tags" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/rlvcqc?utm_source=pinterest&utm_medium=referral&utm_campaign=pink-christmas-wall-art" rel="noopener"><img src="assets/pink-christmas.jpg" alt="Pink Christmas printable wall art and gift tags" width="800" height="1200" loading="lazy"><span class="badge-price">$6</span></a>
           <div class="card-body">
             <div class="tag">6 prints, 4 sizes</div>
             <h3>Pink Christmas Wall Art & Gift Tags</h3>
@@ -424,7 +418,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/yrpgxj?utm_source=pinterest&utm_medium=referral&utm_campaign=santa-letter-kit" rel="noopener"><img src="assets/santa-letter.jpg" alt="Santa letter kit printables" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/yrpgxj?utm_source=pinterest&utm_medium=referral&utm_campaign=santa-letter-kit" rel="noopener"><img src="assets/santa-letter.jpg" alt="Santa letter kit printables" width="800" height="1200" loading="lazy"><span class="badge-price">$5</span></a>
           <div class="card-body">
             <div class="tag">Letters & nice list</div>
             <h3>Santa Letter Kit</h3>
@@ -437,7 +431,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/sjhkxl?utm_source=pinterest&utm_medium=referral&utm_campaign=christmas-advent-calendar" rel="noopener"><img src="assets/advent-calendar.jpg" alt="Christmas Advent calendar activity cards" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/sjhkxl?utm_source=pinterest&utm_medium=referral&utm_campaign=christmas-advent-calendar" rel="noopener"><img src="assets/advent-calendar.jpg" alt="Christmas Advent calendar activity cards" width="800" height="1200" loading="lazy"><span class="badge-price">$5</span></a>
           <div class="card-body">
             <div class="tag">Kids activities</div>
             <h3>Christmas Advent Calendar — 24 Activity Cards</h3>
@@ -450,7 +444,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/christmas-table-printables?utm_source=pinterest&utm_medium=referral&utm_campaign=christmas-table-printables" rel="noopener"><img src="assets/christmas-table.jpg" alt="Christmas table menus, place cards and cracker jokes" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/christmas-table-printables?utm_source=pinterest&utm_medium=referral&utm_campaign=christmas-table-printables" rel="noopener"><img src="assets/christmas-table.jpg" alt="Christmas table menus, place cards and cracker jokes" width="800" height="1200" loading="lazy"><span class="badge-price">$6</span></a>
           <div class="card-body">
             <div class="tag">Menus, place cards, jokes</div>
             <h3>Christmas Table Printables</h3>
@@ -463,7 +457,7 @@
         </article>
 
         <article class="card">
-          <a class="card-media" href="https://kseed.gumroad.com/l/kids-christmas-thank-you-cards?utm_source=pinterest&utm_medium=referral&utm_campaign=kids-christmas-thank-you-cards" rel="noopener"><img src="assets/thank-you-cards.jpg" alt="Kids Christmas fill-in-the-blank thank you cards" width="800" height="1200" loading="lazy"></a>
+          <a class="card-media" href="https://kseed.gumroad.com/l/kids-christmas-thank-you-cards?utm_source=pinterest&utm_medium=referral&utm_campaign=kids-christmas-thank-you-cards" rel="noopener"><img src="assets/thank-you-cards.jpg" alt="Kids Christmas fill-in-the-blank thank you cards" width="800" height="1200" loading="lazy"><span class="badge-price">$5</span></a>
           <div class="card-body">
             <div class="tag">Fill-in-the-blank</div>
             <h3>Kids Christmas Thank You Cards</h3>

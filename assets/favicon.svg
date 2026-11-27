@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="8" fill="#1E2D42"/>
-  <rect x="5" y="5" width="54" height="54" rx="4" fill="none" stroke="#B89552" stroke-width="1.6"/>
-  <rect x="8.5" y="8.5" width="47" height="47" rx="2" fill="none" stroke="#C84B31" stroke-width="1.2"/>
-  <text x="32" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#EFE8DA">K</text>
+  <rect width="64" height="64" rx="10" fill="#2B1E38"/>
+  <rect x="5" y="5" width="54" height="54" rx="6" fill="none" stroke="#C9B6D6" stroke-width="1.5"/>
+  <rect x="9" y="9" width="46" height="46" rx="3" fill="none" stroke="#F06449" stroke-width="1.2"/>
+  <text x="32" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#F7B267">K</text>
 </svg>
