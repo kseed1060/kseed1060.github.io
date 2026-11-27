@@ -1,5 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#1B3B2F"/>
-  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#B88A44" stroke-width="1.6"/>
-  <text x="32" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="600" fill="#D4B87A">K</text>
+  <defs>
+    <linearGradient id="bg" x1="12" y1="8" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5E4576"/>
+      <stop offset="100%" stop-color="#2B1E38"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <g fill="#F7B267">
+    <polygon points="11,13 12.2,15.6 15,15.6 12.7,17.2 13.6,20 11,18.4 8.4,20 9.3,17.2 7,15.6 9.8,15.6"/>
+    <polygon points="53,13 54.2,15.6 57,15.6 54.7,17.2 55.6,20 53,18.4 50.4,20 51.3,17.2 49,15.6 51.8,15.6"/>
+    <polygon points="55.5,36 56.1,37.4 57.6,37.4 56.4,38.3 56.9,39.8 55.5,38.9 54.1,39.8 54.6,38.3 53.4,37.4 54.9,37.4"/>
+  </g>
+  <path fill="#F7B267" d="M22 16h7.4v21.2L44.8 16H53L36.2 37.4 53 52h-8.6L29.4 39.2V52H22V16z"/>
+  <path fill="#F7B267" d="M36.4 14.2c2.2 2.6 5.8 4.1 9.2 3.4 0.4-3.2-1.4-6.8-4.2-8.6-2.2 2.2-4.2 5.2-5 5.2z"/>
 </svg>
